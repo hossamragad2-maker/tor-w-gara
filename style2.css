@@ -1,0 +1,67 @@
+body{
+    background-image: url(img/woloer.webp) ;
+}
+h1{
+    text-align: center ;
+    color: aliceblue;
+}
+
+h1{
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 , p , h5 , h2 , strong ,li , ol , ul {
+  opacity: 0;
+  transform: translateY(-500px);
+  animation: slideDown 1s forwards;
+}
+
+.animated-text p {
+  animation-delay: 0.5s;
+}
+
+@keyframes slideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+div {
+  width: 300px;
+  padding: 20px;
+  background-color: #222;
+  color: rgba(104, 45, 45, 0);
+  border-radius: 15px; /* حواف ممسوحة */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6); /* تأثير إضاءة */
+  text-align: center;
+  margin: 50px auto;
+}
+
+h2{
+    color: gold;
+    text-align: center ;
+}
+
+p{
+    color: aliceblue;
+}
+
+ol{
+    color: aliceblue;
+    
+}
+
+li{
+    color: aliceblue;
+}
+
+strong{
+    color: aliceblue;
+}
+
+h5{
+    color: gold;
+    text-align: center;
+}
